@@ -1,0 +1,4 @@
+Name: markitdown
+Version: 0.1.6
+Declared license: MIT
+Project: https://github.com/microsoft/markitdown#readme

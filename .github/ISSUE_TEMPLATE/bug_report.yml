@@ -1,0 +1,42 @@
+name: Bug report
+description: 报告可复现的转换或界面问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请不要上传含个人信息、商业机密或无权公开内容的文档。
+  - type: input
+    id: version
+    attributes:
+      label: 软件版本
+      placeholder: 1.0.0-preview
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows 版本
+      placeholder: Windows 11 24H2 x64
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望结果
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际结果和报错信息
+    validations:
+      required: true
+

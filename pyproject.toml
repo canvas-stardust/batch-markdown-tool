@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "batch-markdown-tool"
+version = "1.0.0.dev0"
+description = "Offline Windows GUI for converting batches of documents to Markdown"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "AGPL-3.0-only"
+authors = [{ name = "canvas-stardust" }]
+dependencies = [
+  "markitdown[docx,outlook,pdf,pptx,xls,xlsx]==0.1.6",
+  "PyMuPDF==1.27.2.3",
+]
+
+[project.urls]
+Homepage = "https://github.com/canvas-stardust/batch-markdown-tool"
+Repository = "https://github.com/canvas-stardust/batch-markdown-tool"
+Issues = "https://github.com/canvas-stardust/batch-markdown-tool/issues"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+.build/
+build/
+发布包/
+dist/
+输出/
+Markdown转换结果_*/
+*.log
+.DS_Store
+Thumbs.db
+

@@ -1,0 +1,4 @@
+Name: cobble
+Version: 0.1.4
+Declared license: OSI Approved :: BSD License
+Project: http://github.com/mwilliamson/python-cobble
