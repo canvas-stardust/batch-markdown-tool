@@ -6,7 +6,7 @@
 
 ## 下载和使用
 
-1. 在 GitHub 项目页的 **Releases** 中下载 `批量转Markdown工具V1_v1.0.0-preview_windows-x64.zip`。
+1. 在 GitHub 项目页的 **Releases** 中下载 `BatchMarkdownToolV1_v1.0.0-preview_windows-x64.zip`。
 2. 对照 Release 页面公布的 SHA-256 校验值。
 3. 解压后运行 `批量转Markdown工具V1.exe`。
 
@@ -77,4 +77,3 @@ $env:PYTHONPATH = "src"
 ## 免责声明
 
 本软件按“现状”提供，不提供任何明示或默示担保。请在批量处理前备份重要文件，并检查转换结果。
-
